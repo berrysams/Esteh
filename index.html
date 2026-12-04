@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Es Teh Seger – Teh dingin seduh sendiri</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Nunito+Sans:wght@400;600&display=swap">
+<style>
+:root{--bg:#EEF7F4;--ink:#2A1608;--tea:#C8741A;--green:#0B6B50;--lemon:#F7CB46;--paper:#fff;--muted:#5d4a3a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17110C;--ink:#F3EBDD;--paper:#241912;--muted:#c9b9a4;--green:#0A5A43}}
+:root[data-theme="dark"]{--bg:#17110C;--ink:#F3EBDD;--paper:#241912;--muted:#c9b9a4;--green:#0A5A43}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Nunito Sans",system-ui,sans-serif}
+h1,h2,.brand{font-family:"Bricolage Grotesque","Arial Black",sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lemon);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:1.25rem}
+.brand{font-weight:800;font-size:1.3rem;text-decoration:none}
+header nav a{margin-left:1.25rem;font-weight:600;text-decoration:none}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding:3rem 0 4rem}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:800;letter-spacing:-.02em}
+.hero p{max-width:30rem;margin:1.25rem 0 1.75rem;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.85rem 1.4rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--green);border-color:var(--green);color:#fff}
+.glass{width:100%;max-width:22rem;justify-self:center;overflow:visible}
+.ice{animation:bob 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.ice:nth-of-type(2){animation-delay:-1.3s}.ice:nth-of-type(3){animation-delay:-2.6s}
+@keyframes bob{50%{transform:translateY(-7px) rotate(4deg)}}
+@media (prefers-reduced-motion:reduce){.ice{animation:none}}
+#menu{background:var(--green);color:#fff;padding:3.5rem 0}
+#menu h2{font-size:clamp(2rem,5vw,3rem);font-weight:800}
+#menu .lead{margin:.5rem 0 2rem;opacity:.9}
+ul.board{list-style:none;margin:0;padding:0;max-width:44rem}
+.board li{display:flex;align-items:center;gap:.75rem;padding:.9rem 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.nm{display:flex;flex-direction:column}
+.nm b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.25rem;font-weight:800}
+.nm small{opacity:.85}
+.dots{flex:1;border-bottom:3px dotted rgba(255,255,255,.35);align-self:center;min-width:1rem}
+.pr{font-weight:600;white-space:nowrap}
+.q{display:flex;align-items:center;gap:.5rem}
+.q button{width:2.4rem;height:2.4rem;border-radius:50%;border:0;background:var(--lemon);color:#2A1608;font-size:1.3rem;font-weight:800;cursor:pointer}
+.q output{min-width:1.4rem;text-align:center;font-weight:700}
+.total{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;max-width:44rem;margin-top:1.75rem}
+.total strong{font-family:"Bricolage Grotesque",sans-serif;font-size:1.6rem}
+.total .btn{background:var(--lemon);border-color:var(--lemon);color:#2A1608}
+.info{padding:3.5rem 0 3rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.info h2{font-size:1.8rem;font-weight:800;margin-bottom:.5rem}
+.info p{margin:0;color:var(--muted);max-width:26rem}
+footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.95rem}
+@media (max-width:42rem){.hero,.info{grid-template-columns:1fr}.hero{padding-top:1.5rem}.glass{max-width:15rem}
+.board li{flex-wrap:wrap}.dots{display:none}.pr{margin-left:auto}.q{width:100%;justify-content:flex-end}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="#">Haus?? Tehinaja Cuy</a><nav><a href="#menu">Menu</a><a href="#lokasi">Lokasi</a></nav></div></header>
+
+<main>
+<section class="wrap hero">
+  <div>
+    <h1>Es teh dingin, seger sampai tegukan terakhir.</h1>
+    <p>Teh diseduh sendiri tiap pagi, pakai es batu bersih dan gula sesuai selera kamu. Harga mulai Rp4.000.</p>
+    <div class="btns">
+      <a class="btn main" href="#menu">Pilih menu</a>
+      <a class="btn" href="https://wa.me/6283897410400?text=Halo%2C%20saya%20mau%20pesan%20es%20teh" target="_blank" rel="noopener">Tanya lewat WhatsApp</a>
+    </div>
+  </div>
+  <svg class="glass" viewBox="0 0 200 300" role="img" aria-label="Segelas es teh dengan es batu dan sedotan">
+    <defs>
+      <linearGradient id="tea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E49A3C"/><stop offset="1" stop-color="#9A4E10"/></linearGradient>
+      <clipPath id="gl"><path d="M40 40H160L148 280Q147 290 137 290H63Q53 290 52 280Z"/></clipPath>
+    </defs>
+    <g clip-path="url(#gl)">
+      <rect x="30" y="75" width="140" height="230" fill="url(#tea)"/>
+      <rect class="ice" x="62" y="88" width="42" height="42" rx="8" fill="#fff" fill-opacity=".38" stroke="#fff" stroke-opacity=".7" transform="rotate(-12 83 109)"/>
+      <rect class="ice" x="104" y="104" width="38" height="38" rx="8" fill="#fff" fill-opacity=".32" stroke="#fff" stroke-opacity=".7" transform="rotate(15 123 123)"/>
+      <rect class="ice" x="76" y="150" width="40" height="40" rx="8" fill="#fff" fill-opacity=".3" stroke="#fff" stroke-opacity=".7" transform="rotate(8 96 170)"/>
+    </g>
+    <path d="M118 6L98 215" stroke="#F7CB46" stroke-width="9" stroke-linecap="round"/>
+    <path d="M40 40H160L148 280Q147 290 137 290H63Q53 290 52 280Z" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M56 70L64 262" stroke="#fff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/>
+  </svg>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <h2>Menu dan pesan</h2>
+    <p class="lead">Atur jumlahnya, lalu kirim pesanan lewat WhatsApp. Harga di bawah contoh, silakan ganti.</p>
+    <ul class="board" id="board"></ul>
+    <div class="total">
+      <strong id="total">Rp0</strong>
+      <a class="btn" id="wa" href="#" target="_blank" rel="noopener">Pesan lewat WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap info" id="lokasi">
+  <div><h2>Jam buka</h2><p>Setiap hari, 09.00 sampai 21.00. Gula bisa diatur: manis, kurang manis, atau tawar.</p></div>
+  <div><h2>Alamat</h2><p>Jl. Taman Makam Pahlawan Taruna No.72, RT.001/RW.002, Sukaasih, Kec. Tangerang, Kota Tangerang, Banten 15111</p></div>
+</section>
+</main>
+
+<footer><div class="wrap">© Tehinaja Oslo</div></footer>
+
+<script>
+const items=[["Es Teh Manis","Teh seduh, gula pas",5000],["Es Teh Tawar","Tanpa gula, paling ringan",4000],["Es Teh Lemon","Segar, asam manis",8000],["Es Teh Susu","Lembut dan creamy",9000],["Es Teh Leci","Ada leci utuh di dalamnya",10000]];
+const NOMOR="6283897410400";
+const qty=items.map(()=>0);
+const rp=n=>"Rp"+n.toLocaleString("id-ID");
+const board=document.getElementById("board");
+board.innerHTML=items.map((it,i)=>`<li><div class="nm"><b>${it[0]}</b><small>${it[1]}</small></div><span class="dots"></span><span class="pr">${rp(it[2])}</span><div class="q"><button type="button" data-i="${i}" data-d="-1" aria-label="Kurangi ${it[0]}">−</button><output id="q${i}">0</output><button type="button" data-i="${i}" data-d="1" aria-label="Tambah ${it[0]}">+</button></div></li>`).join("");
+function update(){
+  let sum=0,lines=[];
+  items.forEach((it,i)=>{document.getElementById("q"+i).textContent=qty[i];if(qty[i]){sum+=qty[i]*it[2];lines.push(qty[i]+"x "+it[0])}});
+  document.getElementById("total").textContent=rp(sum);
+  const msg=lines.length?"Halo, saya mau pesan:\n"+lines.join("\n")+"\nTotal: "+rp(sum):"Halo, saya mau pesan es teh";
+  document.getElementById("wa").href="https://wa.me/"+NOMOR+"?text="+encodeURIComponent(msg);
+}
+board.addEventListener("click",e=>{
+  const b=e.target.closest("button[data-i]");if(!b)return;
+  const i=+b.dataset.i;qty[i]=Math.max(0,qty[i]+ +b.dataset.d);update();
+});
+update();
+</script>
+</body>
+</html>
